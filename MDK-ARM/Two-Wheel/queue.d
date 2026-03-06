@@ -1,0 +1,15 @@
+two-wheel\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/queue.c
+two-wheel\queue.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdlib.h
+two-wheel\queue.o: D:\keil5\ARM\ARMCC\Bin\..\include\string.h
+two-wheel\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+two-wheel\queue.o: D:\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+two-wheel\queue.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+two-wheel\queue.o: ../Core/Inc/FreeRTOSConfig.h
+two-wheel\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+two-wheel\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+two-wheel\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+two-wheel\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3/portmacro.h
+two-wheel\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+two-wheel\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+two-wheel\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+two-wheel\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/queue.h

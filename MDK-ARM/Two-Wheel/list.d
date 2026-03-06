@@ -1,0 +1,12 @@
+two-wheel\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/list.c
+two-wheel\list.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdlib.h
+two-wheel\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+two-wheel\list.o: D:\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+two-wheel\list.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+two-wheel\list.o: ../Core/Inc/FreeRTOSConfig.h
+two-wheel\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+two-wheel\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+two-wheel\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+two-wheel\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3/portmacro.h
+two-wheel\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+two-wheel\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
